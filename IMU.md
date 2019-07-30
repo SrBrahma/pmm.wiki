@@ -35,4 +35,6 @@ You can also get the magnetic declination in websites like this one http://www.m
 * ### There are multiple easy ways to retrieve the sensors data.
 Read the imu.h file and chose yours. Also read the default Routines to see them being used.
 
+***
+
 [1] Will use the I2C port defined in pmmConsts.h, at the macro "PMM_IMU_I2C_CHANNEL". Be sure to change it to the desired port (Wire, Wire1, Wire2, etc).

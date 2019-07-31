@@ -4,7 +4,7 @@ This system was built to work on **PlatformIO** (https://platformio.org), using 
 
 Code written by **Henrique Bruno Fantauzzi de Almeida**, Rio de Janeiro - RJ - Brazil.
 
-This Wiki is **underdeveloped**. As I left the Rocketry Team, I ceased this software (PMM) development, and quickly wrote this Wiki to just give some initial guidance to my previous coworkers. However, the code is pretty **straightforward**, just **follow the execution order**, and in no time you will feel **confortable **with it.
+This Wiki is **underdeveloped**. As I left the Rocketry Team, I ceased this software (PMM) development, and quickly wrote this Wiki to just give some initial guidance to my previous coworkers. However, the code is pretty **straightforward**, just **follow the execution order**, and in no time you will feel **confortable** with it.
 
 The code is **well commented, well organized and pretty written** (4,513 lines are code, 810 are comments, 1,438 are blank lines, 6,761 total). Also, do Ctrl+Shift+F on macros to know where they are used and where they are defined.
 

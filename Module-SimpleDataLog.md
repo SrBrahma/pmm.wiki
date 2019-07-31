@@ -26,7 +26,7 @@ Listens to the specified address and saves the received data on the SD. Is the "
 
 The main functions are **init()**, **receivedPacket()** and **storeOnSd()**.
 
-There are also the functions getVarIndex(), getVarIndex() and getVar_$type$(). Read how to use them on received.h or on pda Routine code.
+There are also the functions **getVarIndex()**, **getVarIndex()** and **getVar_$type$()**. Read how to use them on receiver.h or on pda Routine code.
 The received data is stored also in a .csv . The path will be:
 
 _**PMM/$System_Name$/Session $Session$/$Tx_Address$/Session $Tx_Session$/simpleDataLog.csv**_

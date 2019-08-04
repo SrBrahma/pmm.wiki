@@ -10,3 +10,5 @@ The code is **well commented, well organized and pretty written** (4,513 lines a
 
 
 Some stuff were removed, as they were quite complex and required some deeper understanding of C/C++ and programming, so to avoid new people of the team eternally asking me for help, I decided to keep it a little simpler.
+
+There are important macros in _selfLib/pmmMain/pmmConsts.h_. Also, if using an existing Routine, take a look on its specific consts.h file.
